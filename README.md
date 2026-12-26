@@ -1,4 +1,4 @@
-# # Gesture 3D Studio
+# Gesture 3D Studio
 
 An interactive web-based 3D drawing and hand-gesture studio built with Python and Google Gemini AI.
 
@@ -11,5 +11,6 @@ An interactive web-based 3D drawing and hand-gesture studio built with Python an
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/jananimarimuthu03-cmd/hand-gesture.git
    cd hand-gesture
+   '''

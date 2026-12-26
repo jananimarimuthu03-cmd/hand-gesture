@@ -14,3 +14,5 @@ An interactive web-based 3D drawing and hand-gesture studio built with Python an
    git clone https://github.com/jananimarimuthu03-cmd/hand-gesture.git
    cd hand-gesture
    '''
+   
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3b234733-3447-47e1-bcc1-9a83f8c9eeee" />
